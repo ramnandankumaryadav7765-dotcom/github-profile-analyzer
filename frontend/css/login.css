@@ -1,0 +1,170 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+}
+
+.login-container{
+    min-height:100vh;
+    display:flex;
+}
+
+/* Left Panel */
+
+.left-panel{
+    flex:1;
+
+    background:#2563eb;
+    color:white;
+
+    padding:80px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.left-panel h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.left-panel p{
+    font-size:1.1rem;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+.features{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.feature{
+    font-size:1.1rem;
+}
+
+/* Right Panel */
+
+.right-panel{
+    flex:1;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+}
+
+.login-card{
+    width:100%;
+    max-width:450px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.login-card h2{
+    margin-bottom:10px;
+}
+
+.login-card p{
+    color:#6b7280;
+    margin-bottom:30px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:20px;
+}
+
+.input-group label{
+    margin-bottom:8px;
+    font-weight:500;
+}
+
+.input-group input{
+    padding:14px;
+
+    border:1px solid #d1d5db;
+    border-radius:10px;
+
+    font-size:1rem;
+
+    outline:none;
+}
+
+.input-group input:focus{
+    border-color:#2563eb;
+}
+
+.login-btn{
+    width:100%;
+
+    padding:14px;
+
+    background:#2563eb;
+    color:white;
+
+    border:none;
+    border-radius:10px;
+
+    font-size:1rem;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s ease;
+}
+
+.login-btn:hover{
+    transform:translateY(-2px);
+}
+
+.signup-link{
+    margin-top:20px;
+    text-align:center;
+}
+
+.signup-link a{
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/*
+   For tablets and mobile devices,
+   stack both panels vertically.
+*/
+
+@media (max-width:768px){
+
+    .login-container{
+        flex-direction:column;
+    }
+
+    .left-panel{
+        padding:50px 30px;
+        text-align:center;
+    }
+
+    .left-panel h1{
+        font-size:2rem;
+    }
+
+    .right-panel{
+        padding:30px;
+    }
+}

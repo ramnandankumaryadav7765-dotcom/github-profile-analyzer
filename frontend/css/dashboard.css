@@ -1,0 +1,356 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#24292e;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.dashboard-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:white;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.logo{
+    font-size:1.4rem;
+    font-weight:700;
+    color:#2563eb;
+}
+
+.user-info{
+    font-weight:500;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.dashboard-container{
+    padding:40px 8%;
+}
+
+/* =========================
+   SEARCH SECTION
+========================= */
+
+.search-section{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.search-section h1{
+    margin-bottom:10px;
+}
+
+.search-section p{
+    color:#6b7280;
+    margin-bottom:25px;
+}
+
+.search-box{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.search-box input{
+    width:550px;
+    max-width:100%;
+
+    padding:15px 20px;
+
+    border:1px solid #d1d5db;
+    border-radius:10px;
+
+    outline:none;
+
+    transition:all 0.3s ease;
+}
+
+.search-box input:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,0.2);
+}
+
+.search-box button{
+    background:#2563eb;
+    color:white;
+
+    border:none;
+    border-radius:10px;
+
+    padding:15px 25px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:all 0.3s ease;
+}
+
+.search-box button:hover{
+    transform:translateY(-3px);
+    background:#1d4ed8;
+}
+
+/* =========================
+   PROFILE CARD
+========================= */
+
+.profile-card{
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+    margin-bottom:40px;
+
+    transition:all 0.3s ease;
+}
+
+.profile-card:hover{
+    transform:translateY(-5px);
+}
+
+.profile-card img{
+    width:100px;
+    height:100px;
+
+    border-radius:50%;
+
+    margin-bottom:15px;
+}
+
+.profile-card h2{
+    margin-bottom:5px;
+}
+
+.profile-card p{
+    color:#6b7280;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.empty-state{
+    padding:40px 20px;
+    text-align:center;
+}
+
+.empty-state h2{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.empty-state p{
+    color:#6b7280;
+    line-height:1.7;
+}
+
+/* =========================
+   PROFILE STATS
+========================= */
+
+.profile-stats{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+
+    margin-top:25px;
+
+    flex-wrap:wrap;
+}
+
+.profile-stats h3{
+    margin-bottom:5px;
+}
+
+.profile-stats p{
+    color:#6b7280;
+}
+
+/* =========================
+   STATISTICS GRID
+========================= */
+
+.stats-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+    margin-bottom:40px;
+}
+
+.stat-card{
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+    transition:all 0.3s ease;
+}
+
+.stat-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 35px rgba(37,99,235,0.15);
+}
+
+.stat-card h3{
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    color:#6b7280;
+}
+
+/* =========================
+   AI INSIGHTS SECTION
+========================= */
+
+.ai-section{
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+    transition:all 0.3s ease;
+}
+
+.ai-section:hover{
+    transform:translateY(-5px);
+}
+
+.ai-section h2{
+    margin-bottom:15px;
+}
+
+.ai-description{
+    color:#6b7280;
+    margin-bottom:25px;
+}
+
+/* AI Feature Badges */
+
+.ai-features{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+
+    margin-bottom:30px;
+}
+
+.ai-feature{
+    background:#f3f4f6;
+
+    padding:12px 18px;
+
+    border-radius:10px;
+
+    font-weight:500;
+
+    transition:all 0.3s ease;
+}
+
+.ai-feature:hover{
+    background:#2563eb;
+    color:white;
+
+    transform:translateY(-3px);
+}
+
+/* Unlock Button */
+
+.ai-section button{
+    background:#2563eb;
+    color:white;
+
+    border:none;
+
+    padding:14px 25px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:all 0.3s ease;
+}
+
+.ai-section button:hover{
+    transform:translateY(-3px);
+    background:#1d4ed8;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width:768px){
+
+    .dashboard-header{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    .search-box input{
+        width:100%;
+    }
+
+    .search-box button{
+        width:100%;
+    }
+
+    .profile-stats{
+        gap:25px;
+    }
+
+    .ai-features{
+        flex-direction:column;
+    }
+
+    .dashboard-container{
+        padding:30px 5%;
+    }
+}
